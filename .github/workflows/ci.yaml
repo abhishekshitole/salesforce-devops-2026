@@ -3,13 +3,11 @@ run-name: 'CI Pipeline is running'
 
 on:
   push:
-    branches: [uat,main]
-  pull_request:
-    branches: [dev]
+
 jobs:
   build-and-validate:
     name: Build and validate the salesforce changes
-    runs-on: ubantu-latest
+    runs-on: ubuntu-latest
    steps:
       - name: Print
         run: echo "Hello World"
